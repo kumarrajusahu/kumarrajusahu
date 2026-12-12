@@ -1,5 +1,5 @@
 # Raju Kumar Sahu  
-### Data Analyst | SQL Server | Power BI | Excel | Python  
+### Data Analyst | T-SQL Server | Power BI | Excel | Python  
 
 New Delhi, India  
 rk.sahu.contact@gmail.com  
@@ -8,12 +8,12 @@ rk.sahu.contact@gmail.com
 ---
 
 ## Summary  
-Data Analyst skilled in **data cleaning, EDA, visualization, and dashboarding** using **Excel, SQL, Power BI, and Python**. Experienced in transforming large datasets into **actionable business insights**.
+Data Analyst skilled in **data cleaning, EDA, visualization, and dashboarding** using **Excel, T-SQL, Power BI, and Python**. Experienced in transforming large datasets into **actionable business insights**.
 
 ---
 
 ## Skills  
-**Tools:** Excel, Power BI, SQL, Python  
+**Tools:** Excel, Power BI, T-SQL, Python  
 **Libraries:** Pandas, NumPy, Matplotlib  
 **Core:** Data Cleaning, EDA, Visualization, Statistics, BI Reporting  
 
@@ -49,7 +49,6 @@ B.A – CCS University Meerut (2023)
 
 ## Certifications  
 - Deloitte Data Analytics Virtual Internship  
-- JavaScript – Great Learning
 - Data Analytics - Delhi School Of Skill Development
 
 ---
